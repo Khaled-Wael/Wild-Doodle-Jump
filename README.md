@@ -1,31 +1,21 @@
-<img src="icon.png" width="200" alt="Wild Doodle Jump">
+<p align="center">
+  <img src="icon.png" width="200" alt="Wild Doodle Jump">
+</p>
 
-# Wild Doodle Jump
+<h1 align="center">Wild Doodle Jump</h1>
 
-Wild Doodle Jump is a jungle-themed jumping game inspired by Doodle Jump. A little green character bounces up platforms, and your goal is to climb as high as you can. Some platforms break when you land on them, and a gorilla shows up now and then to scare you. There are sound effects for jumping, the gorilla, and losing.
+<p align="center">
+  <strong>Wild Doodle Jump is a jungle-themed jumping game inspired by Doodle Jump. A little green character bounces up platforms, and your goal is to climb as high as you can. Some platforms break when you land on them, and a gorilla shows up now and then to scare you. There are sound effects for jumping, the gorilla, and losing.</strong>
+</p>
 
-## How to run
+**play it online on:** https://khaled-wael.github.io/Wild-Doodle-Jump/
 
-Play it online here: https://khaled-wael.github.io/Wild-Doodle-Jump/
+and still you can download the project and run it locally on your browser from the index.html file. 
 
-Or run it locally by downloading the project and opening `index.html` in your browser.
 
-## Controls
+**Controls:** that's too simple, you can use the **Right** and **Left** arrows keys in your keyboard or the (**A & D**) keys to move, and **Space** to restart after the game over. 
 
-- **Left / Right arrow keys** (or **A / D**): move
-- **Space**: restart after game over
-
-## Features
-
-- Endless climbing with a score counter
-- Broken platforms that make you fall
-- A gorilla that appears from time to time, touch it and you lose
-- Sound effects for jumping, the gorilla, and game over
-
-## How I made it
-
-I built the whole game from scratch using only HTML, CSS, and JavaScript:
-
-- **HTML**: a single `<canvas>` element that the game is drawn on
-- **CSS**: styling and the jungle background
-- **JavaScript**: all the game logic, including movement, gravity, platform generation, collision detection, scoring, the gorilla, and sounds
+**How I Started:** i have watched a game tutorial for the game and make assets by my hand and started coding the game using **HTML**, **CSS**, and **JavaScript** to build the whole logic of the game... added some new features for the game like:
+- the broken platforms that distract the gamer to make it harder.
+- the gorilla monster that can beat you and restart the game again.
+- added some sounds to look nicer.

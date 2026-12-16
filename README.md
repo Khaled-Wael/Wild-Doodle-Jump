@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="icon.png" width="200" alt="Wild Doodle Jump">
-</p>
-
 <h1 align="center">Wild Doodle Jump</h1>
 
 <p align="center">
